@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Real Black Friday Deals, Checked 27 Nov 2026</title>
+<meta name="description" content="30 real Black Friday and Cyber Monday deals, each with store, sale price, usual price, discount and check time. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <h1>DEAL<span>HOUND</span></h1>
+      <p class="tag">Black Friday Deal Finder &middot; 27 Nov 2026</p>
+    </div>
+    <p class="hero">Real Black Friday prices, checked by hand on <strong>27 Nov 2026</strong>.
+    Every deal names its store, its sale price, its usual price, and when the price was checked —
+    plus an honest verdict on whether it is really a deal.</p>
+    <ul class="stats">
+      <li><b id="stat-deals">30 deals</b></li>
+      <li><b id="stat-stores">3 stores</b></li>
+      <li><b id="stat-save">total savings</b></li>
+      <li><b id="stat-best">Best deal</b></li>
+    </ul>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="row">
+      <input id="search" type="search" placeholder="Search deals — try &quot;AirPods&quot;, &quot;OLED&quot;, &quot;vacuum&quot;&hellip;" aria-label="Search deals">
+      <label>Store <select id="store-filter" aria-label="Filter by store"></select></label>
+      <label>Min discount
+        <select id="discount-filter" aria-label="Minimum discount">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort" aria-label="Sort deals">
+          <option value="discount">Biggest discount %</option>
+          <option value="savings">Biggest $ saving</option>
+          <option value="price">Lowest price</option>
+          <option value="verdict">Best verdict first</option>
+        </select>
+      </label>
+    </div>
+    <nav id="category-chips" class="chips" aria-label="Filter by category"></nav>
+    <p id="result-count">Showing 30 of 30 deals</p>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="deal-grid"></div>
+  <div id="deal-detail" style="display:none"></div>
+
+  <section class="legend" aria-label="How to read the verdicts">
+    <h2>How to read the verdicts</h2>
+    <dl>
+      <dt>NEW LOW</dt><dd>The lowest price the trackers have ever recorded for this product.</dd>
+      <dt>STRONG DEAL</dt><dd>30% or more off a current model, with the saving confirmed by the store or a deals source.</dd>
+      <dt>GOOD DEAL</dt><dd>A real cut worth buying — but check the notes: it may be a first discount or a small one.</dd>
+      <dt>ROUTINE SALE</dt><dd>A small cut or a price beaten elsewhere. We list it so you can see what to skip.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>How these deals were checked.</strong> Each price was read on 27 Nov 2026 from the
+    source named on its card: a store's own Black Friday release, or a deals roundup that names the
+    store (9to5Toys, Tom's Guide / TechRadar trackers, Yahoo's shopping editors). The store link opens
+    the store's listing for the exact product — confirm the model number matches before you buy.</p>
+    <p><strong>Prices move.</strong> Amazon prices in particular change daily, and a deal can sell out.
+    The "usual" price is the store's own list price; where a store only published the saving, the usual
+    price is that saving added back to the sale price. Percentages are computed from the two prices shown.</p>
+    <p>DealHound is an independent deal finder built for make.fun's Black Friday bounty. It is not
+    affiliated with Amazon, Best Buy, Walmart, Apple, Sony, Samsung, LG, TCL, Dyson, Nintendo or any
+    store named here. Sale runs 19–30 Nov 2026; Cyber Monday is 30 Nov.</p>
+  </div>
+</footer>
+
+<script src="deals.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
